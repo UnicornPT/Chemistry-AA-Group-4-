@@ -1,0 +1,6 @@
+{
+  "name": "Group VII Halogens Lab — IGCSE 0620",
+  "description": "Interactive Grade 8 IGCSE 0620 chemistry simulation for Group VII halogens (Cl2, Br2, I2), temperature state changes, displacement reactions, and a Mystery Element quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
